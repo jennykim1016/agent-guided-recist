@@ -129,6 +129,11 @@ After nnInteractive generates a candidate, Qwen compares matched baseline/candid
 
 The historical two-GPU launcher is retained in `agent/run_case.py`; `agent/prepare_runtime.py` assembles its runtime. It requires Linux Landlock ABI >= 3, compatible GPU resources, local checkpoint metadata, and private input manifests. Server paths in launch/isolation scaffolding are replaced with placeholders. See `docs/agent_execution.md`; this launcher has not been certified on an arbitrary workstation.
 
+The separate Figure 1H single-slice direct-outline prompt, generation settings,
+and JSON-coordinate display procedure are documented in
+[`docs/direct_outline.md`](docs/direct_outline.md). This illustration is separate
+from the agent workflow and cohort analyses.
+
 ## Dice, diameter, and response analysis
 
 - Segmentation uses full-volume binary three-dimensional Dice on the native grid. Reference-volume bins are `<0.1`, `0.1–0.5`, `0.5–1`, `1–2`, `2–5`, `5–10`, `10–50`, and `≥50 mL`.
