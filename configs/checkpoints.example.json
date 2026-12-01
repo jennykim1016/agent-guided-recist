@@ -1,0 +1,6 @@
+{
+  "sam": "/path/to/checkpoints/sam_med3d.pth",
+  "vista": "/path/to/checkpoints/vista3d/model.pt",
+  "segvol": "/path/to/checkpoints/SegVol_v1.pth",
+  "nninteractive": "/path/to/nnInteractive_v1.0/fold_0/checkpoint_final.pth"
+}

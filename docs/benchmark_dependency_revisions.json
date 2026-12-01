@@ -1,0 +1,18 @@
+[
+  {
+    "component": ".",
+    "commit": "38483383fd7ef542e4aa3ed771cda12886ab0ede"
+  },
+  {
+    "component": "submodules/SegVol",
+    "commit": "4ee0a47f75a6a1b714b485c3357a23a7a3cd86e3"
+  },
+  {
+    "component": "submodules/SAMMed3D",
+    "commit": "e8d2e0a988a7ef78389884a4adb0790d12ac0f14"
+  },
+  {
+    "component": "submodules/vista3d",
+    "commit": "8bb7572d163373ed73d136d2c0eacb152f79664c"
+  }
+]

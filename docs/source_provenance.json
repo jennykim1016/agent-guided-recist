@@ -1,0 +1,236 @@
+{
+  "benchmark_source_commit": "a406f080a060395ef565cb8a2913a076595abcb6",
+  "agent_source": "Historical single-model runtime used for the frozen-baseline development rerun",
+  "release_type": "Code-only research source release; portability edits are not an inference rerun",
+  "files": [
+    {
+      "file": "agent/agent/action_plan.py",
+      "source_sha256": "8c9c8b60c97d54144e615979eea217d22c8ae6e6fc187c5bc6f2a0455e9461a6",
+      "release_sha256": "8c9c8b60c97d54144e615979eea217d22c8ae6e6fc187c5bc6f2a0455e9461a6",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/agent_action.py",
+      "source_sha256": "a171841abd0c8f6614f247643750372b1cc08eedb1c715641b50360371e3b36a",
+      "release_sha256": "a171841abd0c8f6614f247643750372b1cc08eedb1c715641b50360371e3b36a",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/anatomy.py",
+      "source_sha256": "7940f1164c9d7543433ffc8e35e65d39ed90f9b946d5f2770a8a406b03b39250",
+      "release_sha256": "7940f1164c9d7543433ffc8e35e65d39ed90f9b946d5f2770a8a406b03b39250",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/canonical_context.py",
+      "source_sha256": "3d35bc36d7d9dbf19a78891d5592aab3d468e4dd50a84f76dd2d7cd2c3ba1393",
+      "release_sha256": "3d35bc36d7d9dbf19a78891d5592aab3d468e4dd50a84f76dd2d7cd2c3ba1393",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/comparison_decision.py",
+      "source_sha256": "804881eee251e2a187f6efefc5d6f5feba1595c4ad2b228b5706c3c354d327b2",
+      "release_sha256": "804881eee251e2a187f6efefc5d6f5feba1595c4ad2b228b5706c3c354d327b2",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/comparison_views.py",
+      "source_sha256": "4671e0aacadbe13bf7c324799fb17d7c842ab0af6ff7768d1b5632a4dc3bead4",
+      "release_sha256": "4671e0aacadbe13bf7c324799fb17d7c842ab0af6ff7768d1b5632a4dc3bead4",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/config.py",
+      "source_sha256": "e876cf50e7d451e838c41c1506bcb6f69bbfbd945acd50716ae4ee0d986efd5c",
+      "release_sha256": "e876cf50e7d451e838c41c1506bcb6f69bbfbd945acd50716ae4ee0d986efd5c",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/controller.py",
+      "source_sha256": "84347f90fe229d99b958b28e2403c25ae99a9383ff7bda3a7318405b3afe9eb2",
+      "release_sha256": "84347f90fe229d99b958b28e2403c25ae99a9383ff7bda3a7318405b3afe9eb2",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/initial_views.py",
+      "source_sha256": "a4cedbe47a12b1a49a7ea11d2f7e2405f73ffe451f998953f2ad7c0ec7c27428",
+      "release_sha256": "a4cedbe47a12b1a49a7ea11d2f7e2405f73ffe451f998953f2ad7c0ec7c27428",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/main.py",
+      "source_sha256": "6297c12bbfc2594579778d58955a37e1287bf027f89c13c98b324c1294109881",
+      "release_sha256": "6297c12bbfc2594579778d58955a37e1287bf027f89c13c98b324c1294109881",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/named_coordinates.py",
+      "source_sha256": "1237d18a599b28e5bc193587a68d0e1895b13db02cb0586172086684bd0d9371",
+      "release_sha256": "1237d18a599b28e5bc193587a68d0e1895b13db02cb0586172086684bd0d9371",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/nninteractive_api.py",
+      "source_sha256": "fbad6f30b63005b2b3a6869b47c448b07e0ccb9ab6f45bb71e7a1f297e0d2d83",
+      "release_sha256": "fbad6f30b63005b2b3a6869b47c448b07e0ccb9ab6f45bb71e7a1f297e0d2d83",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/observation_policy.py",
+      "source_sha256": "a252b83b5276286a0abc073a53556b13dbacd745ba743561545fa4a358682f1e",
+      "release_sha256": "a252b83b5276286a0abc073a53556b13dbacd745ba743561545fa4a358682f1e",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/questionnaire.py",
+      "source_sha256": "e17884e677b0adb87f2757a8f273e9ce7db5c7d3174e0ded53d460e3d8927eac",
+      "release_sha256": "e17884e677b0adb87f2757a8f273e9ce7db5c7d3174e0ded53d460e3d8927eac",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/qwen_client.py",
+      "source_sha256": "b9c98baafe3f2cd833e4a02362383499f5c135ec959b8cc99690736c0156c7ad",
+      "release_sha256": "b9c98baafe3f2cd833e4a02362383499f5c135ec959b8cc99690736c0156c7ad",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/qwen_review.py",
+      "source_sha256": "5abb8bc7fa8df64120f69ad51e253bb80cd800563320055684d99f76cae736a4",
+      "release_sha256": "5abb8bc7fa8df64120f69ad51e253bb80cd800563320055684d99f76cae736a4",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/rendering.py",
+      "source_sha256": "60a4bc62c2e4f5cdca92018776bcd208a8a3be69df6a82c718cadd9b9892ff24",
+      "release_sha256": "60a4bc62c2e4f5cdca92018776bcd208a8a3be69df6a82c718cadd9b9892ff24",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/reproducibility.py",
+      "source_sha256": "c7d903b891ce4f73a1263bb7b4d1f9b51698df5d50f1e0deeee000b8c64ecf4a",
+      "release_sha256": "c7d903b891ce4f73a1263bb7b4d1f9b51698df5d50f1e0deeee000b8c64ecf4a",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/session_state.py",
+      "source_sha256": "e967716a6908b538a60b72a58d54077181da2edc278764ec9d4d17d5ec9b0143",
+      "release_sha256": "e967716a6908b538a60b72a58d54077181da2edc278764ec9d4d17d5ec9b0143",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/view_geometry.py",
+      "source_sha256": "c0777b19a1e5472b0040cf18626a4fff4cb96a99477f66614a02e9d3d3bdeba7",
+      "release_sha256": "c0777b19a1e5472b0040cf18626a4fff4cb96a99477f66614a02e9d3d3bdeba7",
+      "edited": false
+    },
+    {
+      "file": "agent/agent/skill.md",
+      "source_sha256": "e7c6989a7c82e8592faa4286ec3095a09bcc036fc17d46d10ce62d7e9912ea3d",
+      "release_sha256": "e7c6989a7c82e8592faa4286ec3095a09bcc036fc17d46d10ce62d7e9912ea3d",
+      "edited": false
+    },
+    {
+      "file": "agent/shape_policy.py",
+      "source_sha256": "b9d0fd9582873455888b4c20a5863b41b9c7469b9f7421a4b461652d0ca1caaa",
+      "release_sha256": "b9d0fd9582873455888b4c20a5863b41b9c7469b9f7421a4b461652d0ca1caaa",
+      "edited": false
+    },
+    {
+      "file": "agent/boolean_const_compat.py",
+      "source_sha256": "acfbd67ddadff877788f6e4ef3b8e71d93dd5bdf5cd932c0f55c43a6741bc2c4",
+      "release_sha256": "acfbd67ddadff877788f6e4ef3b8e71d93dd5bdf5cd932c0f55c43a6741bc2c4",
+      "edited": false
+    },
+    {
+      "file": "agent/prepare_runtime.py",
+      "source_sha256": "04119c362907be7affcd309884101a05457e4a3f2fbe437231521ba4ff317885",
+      "release_sha256": "04119c362907be7affcd309884101a05457e4a3f2fbe437231521ba4ff317885",
+      "edited": false
+    },
+    {
+      "file": "agent/run_case.py",
+      "source_sha256": "ed6716c9cb092194635cdcd39231cfc7daff630c68b48c30cd63900282a296d3",
+      "release_sha256": "db5b48e5c13ac2bac55d084af973b9f63850a39e8c737bc0aa01cca467a6fd46",
+      "edited": true
+    },
+    {
+      "file": "agent/evaluate_case.py",
+      "source_sha256": "12481744aad61b5551ffb0d188780ddc3eb6c8fb8b043e93b4d4821966cbc418",
+      "release_sha256": "12481744aad61b5551ffb0d188780ddc3eb6c8fb8b043e93b4d4821966cbc418",
+      "edited": false
+    },
+    {
+      "file": "agent/transport/consulting_client.py",
+      "source_sha256": "906f6163ee79cc31e18d78c7a4b84223f37d9df375dbf5643fcd889b502da20d",
+      "release_sha256": "906f6163ee79cc31e18d78c7a4b84223f37d9df375dbf5643fcd889b502da20d",
+      "edited": false
+    },
+    {
+      "file": "agent/transport/json_constraints.py",
+      "source_sha256": "11eb87593e7b921a46b339398745deb9bc585ae147574cf1538c33e0d5b43129",
+      "release_sha256": "11eb87593e7b921a46b339398745deb9bc585ae147574cf1538c33e0d5b43129",
+      "edited": false
+    },
+    {
+      "file": "agent/transport/model_client.py",
+      "source_sha256": "b53876cacddb4cdfeb77c28cbe84c65ba61ac5639b560dd67616f49068724caf",
+      "release_sha256": "b53876cacddb4cdfeb77c28cbe84c65ba61ac5639b560dd67616f49068724caf",
+      "edited": false
+    },
+    {
+      "file": "agent/transport/prose_quality.py",
+      "source_sha256": "e7ae56474051771c062cd755b9ff91c8a6294ceb43d6dff6efa4ab4da1882471",
+      "release_sha256": "e7ae56474051771c062cd755b9ff91c8a6294ceb43d6dff6efa4ab4da1882471",
+      "edited": false
+    },
+    {
+      "file": "agent/transport/resident_models.py",
+      "source_sha256": "78c4def0c9ab9b0cf2dbe720bedc81a960728b0f22f8b92aae91388c176bc59f",
+      "release_sha256": "78c4def0c9ab9b0cf2dbe720bedc81a960728b0f22f8b92aae91388c176bc59f",
+      "edited": false
+    },
+    {
+      "file": "agent/transport/worker.py",
+      "source_sha256": "9251ba5fcc2cc5d9fb3c77ce8c68b5af60e35448d20a8011d8ac1e30054f3c03",
+      "release_sha256": "c7262d3988a0667300ebfa83f873d22c9df4c9e8a306da65db57cd26ceb7a6d4",
+      "edited": true
+    },
+    {
+      "file": "benchmark/reference_adapters.py",
+      "source_sha256": "711d4a9c4a26618fcf952243b004b15d59d238d95e74cd0bef5dbb238fe5809c",
+      "extracted_functions": [
+        "sha",
+        "dump",
+        "load",
+        "versions",
+        "common_setup",
+        "save_prediction",
+        "recover",
+        "seal",
+        "vista",
+        "nninteractive"
+      ],
+      "edited": true
+    },
+    {
+      "file": "benchmark/sam.py",
+      "source_sha256": "de9c9cb8a675cc285a8bce69d7383813441583f718468abbf619a1de0c01f9b6",
+      "extracted_functions": [
+        "sam"
+      ],
+      "edited": true
+    },
+    {
+      "file": "benchmark/segvol.py",
+      "source_sha256": "1d97a30361f5019b95855b341ef9a5b0c3bf419baa75a421a5255a4325dd2a86",
+      "edited": true,
+      "change": "Removed only the server-specific separate evaluation branch and its CLI choice."
+    },
+    {
+      "file": "analysis/response_core.py",
+      "source_sha256": "c198fca892ba7f7f70fb7ff46f281c982541777c73f29c6a6775c76fc3f2ee7e",
+      "release_sha256": "c198fca892ba7f7f70fb7ff46f281c982541777c73f29c6a6775c76fc3f2ee7e",
+      "edited": false
+    }
+  ]
+}
